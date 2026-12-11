@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>QuietFeed</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <div class="brand-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"/><line x1="1" y1="1" x2="23" y2="23"/></svg></div>
+        <div><h1>QuietFeed</h1><span class="sub">Intentional Video Watching</span></div>
+      </div>
+      <label class="switch"><input type="checkbox" id="enToggle"><span class="slider"></span></label>
+    </header>
+
+    <div class="segmented">
+      <button type="button" class="seg-btn" id="preStudy">Deep Study</button>
+      <button type="button" class="seg-btn" id="preIntent">Intentional</button>
+      <button type="button" class="seg-btn" id="preOff">Normal</button>
+    </div>
+
+    <section class="card col">
+      <div class="row"><span>Hide Homepage Feed</span><label class="switch"><input type="checkbox" id="tHome"><span class="slider"></span></label></div>
+      <div class="row"><span>Hide Shorts + Redirect to Player</span><label class="switch"><input type="checkbox" id="tShorts"><span class="slider"></span></label></div>
+      <div class="row"><span>Hide Recommended Sidebar</span><label class="switch"><input type="checkbox" id="tSide"><span class="slider"></span></label></div>
+      <div class="row"><span>Hide Comments Section</span><label class="switch"><input type="checkbox" id="tComm"><span class="slider"></span></label></div>
+      <div class="row"><span>Hide End Screens &amp; Cards</span><label class="switch"><input type="checkbox" id="tEnd"><span class="slider"></span></label></div>
+      <div class="row"><span>Hide Live Chat</span><label class="switch"><input type="checkbox" id="tChat"><span class="slider"></span></label></div>
+      <div class="row"><span>Disable YouTube Autoplay</span><label class="switch"><input type="checkbox" id="tAuto"><span class="slider"></span></label></div>
+      <div class="row"><span>Calm Grayscale Thumbnails</span><label class="switch"><input type="checkbox" id="tGray"><span class="slider"></span></label></div>
+    </section>
+
+    <div class="row">
+      <button class="btn" id="pauseBtn" type="button" style="flex:1">Pause 15m</button>
+      <button class="btn" id="resetBtn" type="button" style="flex:1">Reset to Defaults</button>
+    </div>
+
+    <footer class="footer"><span>Preserves playlists &amp; transcripts</span><span>100% Local</span></footer>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

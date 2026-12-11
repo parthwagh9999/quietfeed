@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "QuietFeed — Video Distraction Stripper",
+  "version": "1.1.0",
+  "description": "Surgically hide YouTube Home Feed, Shorts, recommendations, comments, end-cards, and live chat while preserving playlists and transcripts.",
+  "permissions": [
+    "storage",
+    "scripting",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://www.youtube.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "QuietFeed"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*"
+      ],
+      "js": [
+        "content/quietfeed.js"
+      ],
+      "css": [
+        "content/quietfeed.css"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}
