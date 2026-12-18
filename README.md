@@ -6,6 +6,16 @@
 
 ![QuietFeed Preview](docs/preview.png)
 
+## What It Can Do (Screenshots)
+
+| 1. Calm Feed Toggles | 2. Study Mode Preset |
+| :---: | :---: |
+| ![1. Calm Feed Toggles](docs/01-overview.png)<br>_Granular switches for Home Feed, Shorts, Sidebar, Comments, and Grayscale._ | ![2. Study Mode Preset](docs/02-action.png)<br>_One click strips distraction algorithms while keeping search & subscriptions._ |
+
+| 3. Intent-Only Preset | 4. Standard Feed Restore |
+| :---: | :---: |
+| ![3. Intent-Only Preset](docs/03-controls.png)<br>_Minimal monochrome mode for targeted tutorial lookups._ | ![4. Standard Feed Restore](docs/04-result.png)<br>_One-click Off preset restores default browsing immediately._ |
+
 ## Overview
 Surgically hide YouTube Home Feed, Shorts, recommendations, comments, end-cards, and live chat while preserving playlists and transcripts. Built using `Toolbar Action Popup, Content Script Page Integration, Background Service Worker` with `chrome.storage.local` persistence and zero external dependencies.
 
@@ -55,6 +65,10 @@ content/
   quietfeed.js
 docs/
   preview.png
+  01-overview.png
+  02-action.png
+  03-controls.png
+  04-result.png
 icons/
   icon128.png
   icon16.png
